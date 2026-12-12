@@ -14,12 +14,12 @@ x install lychee
 
 ## Code insight
 
-Total: **65,158** lines of code across **227** files in the top 5 languages.
+Total: **65,154** lines of code across **227** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Svg | 28,054 | 5 | 1 | 9 |
-| Rust | 25,131 | 1,305 | 3,972 | 142 |
+| Rust | 25,127 | 1,305 | 3,971 | 142 |
 | Html | 10,356 | 35 | 72 | 42 |
 | Json | 760 | 0 | 0 | 1 |
 | Toml | 469 | 192 | 156 | 33 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `nightly` (2026-05-01)
-- **Last commit**: 2026-11-12
+- **Last commit**: 2026-12-11
 - **Assets in release**: 25
 
 ## Popularity
 
-- **Stars**: 4,199 · **Forks**: 261 · **Open issues**: 600 · **Contributors**: 122
+- **Stars**: 4,202 · **Forks**: 261 · **Open issues**: 600 · **Contributors**: 123
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 1353 · **Open PRs**: 28 · **Closed issues**: 531 · **Open issues**: 69 · **Commits**: 2210
+- **Releases**: 63 · **Merged PRs**: 1354 · **Open PRs**: 28 · **Closed issues**: 531 · **Open issues**: 69 · **Commits**: 2211
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 0 | 14 | 1 | 9 | 0 |
-| last60d | 2026-10-12 | 1 | 13 | 17 | 1 | 13 | 15 |
-| 90d | 2026-09-12 | 1 | 22 | 19 | 6 | 17 | 36 |
-| last180d | 2026-06-14 | 1 | 54 | 25 | 17 | 24 | 75 |
-| 360d | 2025-12-16 | 9 | 203 | 28 | 73 | 43 | 246 |
-| last720d | 2024-12-21 | 23 | 379 | 28 | 175 | 56 | 537 |
+| 30d | 2026-11-12 | 1 | 1 | 14 | 1 | 9 | 1 |
+| last60d | 2026-10-13 | 1 | 12 | 17 | 1 | 12 | 16 |
+| 90d | 2026-09-13 | 1 | 23 | 19 | 6 | 17 | 37 |
+| last180d | 2026-06-15 | 1 | 54 | 25 | 17 | 24 | 76 |
+| 360d | 2025-12-17 | 9 | 204 | 28 | 72 | 43 | 247 |
+| last720d | 2024-12-22 | 23 | 380 | 28 | 175 | 56 | 538 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for lychee lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:24:13Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:00:26Z._
