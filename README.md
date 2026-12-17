@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,210 · **Forks**: 262 · **Open issues**: 600 · **Contributors**: 123
+- **Stars**: 4,211 · **Forks**: 262 · **Open issues**: 600 · **Contributors**: 123
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 2 | 12 | 1 | 9 | 4 |
-| last60d | 2026-10-17 | 1 | 14 | 15 | 1 | 12 | 15 |
-| 90d | 2026-09-17 | 1 | 24 | 18 | 5 | 17 | 33 |
-| last180d | 2026-06-19 | 1 | 56 | 24 | 17 | 24 | 75 |
-| 360d | 2025-12-21 | 9 | 203 | 27 | 68 | 43 | 240 |
-| last720d | 2024-12-26 | 23 | 380 | 27 | 173 | 55 | 542 |
+| 30d | 2026-11-17 | 1 | 2 | 12 | 1 | 9 | 4 |
+| last60d | 2026-10-18 | 1 | 14 | 15 | 1 | 11 | 15 |
+| 90d | 2026-09-18 | 1 | 24 | 18 | 5 | 16 | 33 |
+| last180d | 2026-06-20 | 1 | 55 | 24 | 16 | 24 | 75 |
+| 360d | 2025-12-22 | 9 | 202 | 27 | 67 | 43 | 240 |
+| last720d | 2024-12-27 | 23 | 380 | 27 | 173 | 55 | 542 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for lychee lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:23:44Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:12:37Z._
