@@ -24,6 +24,16 @@ Total: **65,152** lines of code across **227** files in the top 5 languages.
 | Json | 760 | 0 | 0 | 1 |
 | Toml | 466 | 192 | 156 | 33 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.7 / 10**
+
+Lowest-scoring checks:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## Source
 
 - **Upstream**: <https://github.com/lycheeverse/lychee>
@@ -38,7 +48,7 @@ Total: **65,152** lines of code across **227** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,219 · **Forks**: 262 · **Open issues**: 600 · **Contributors**: 123
+- **Stars**: 4,222 · **Forks**: 262 · **Open issues**: 600 · **Contributors**: 123
 
 ## Totals (cumulative)
 
@@ -48,12 +58,12 @@ Total: **65,152** lines of code across **227** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 2 | 12 | 1 | 9 | 4 |
-| last60d | 2026-10-20 | 1 | 10 | 15 | 1 | 11 | 15 |
-| 90d | 2026-09-20 | 1 | 23 | 18 | 5 | 16 | 33 |
-| last180d | 2026-06-22 | 1 | 53 | 23 | 16 | 23 | 75 |
-| 360d | 2025-12-24 | 9 | 201 | 27 | 67 | 43 | 240 |
-| last720d | 2024-12-29 | 23 | 380 | 27 | 173 | 55 | 542 |
+| 30d | 2026-11-20 | 1 | 2 | 12 | 1 | 9 | 4 |
+| last60d | 2026-10-21 | 1 | 10 | 14 | 1 | 11 | 15 |
+| 90d | 2026-09-21 | 1 | 21 | 18 | 4 | 16 | 33 |
+| last180d | 2026-06-23 | 1 | 53 | 23 | 16 | 23 | 75 |
+| 360d | 2025-12-25 | 9 | 201 | 27 | 66 | 43 | 240 |
+| last720d | 2024-12-30 | 23 | 379 | 27 | 173 | 55 | 542 |
 
 ## Release assets
 
@@ -94,4 +104,4 @@ Install metadata for lychee lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:14:05Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:01:42Z._
