@@ -14,12 +14,12 @@ x install lychee
 
 ## Code insight
 
-Total: **65,205** lines of code across **227** files in the top 5 languages.
+Total: **65,224** lines of code across **227** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Svg | 28,054 | 5 | 1 | 9 |
-| Rust | 25,181 | 1,305 | 3,983 | 142 |
+| Rust | 25,200 | 1,300 | 3,986 | 142 |
 | Html | 10,356 | 35 | 72 | 42 |
 | Json | 760 | 0 | 0 | 1 |
 | Toml | 466 | 192 | 156 | 33 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `nightly` (2026-12-28)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 4,252 · **Forks**: 265 · **Open issues**: 601 · **Contributors**: 125
+- **Stars**: 4,256 · **Forks**: 269 · **Open issues**: 602 · **Contributors**: 125
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 1363 · **Open PRs**: 31 · **Closed issues**: 532 · **Open issues**: 69 · **Commits**: 2226
+- **Releases**: 65 · **Merged PRs**: 1365 · **Open PRs**: 33 · **Closed issues**: 532 · **Open issues**: 70 · **Commits**: 2231
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 3 | 8 | 15 | 1 | 5 | 13 |
-| last60d | 2026-10-31 | 3 | 15 | 19 | 2 | 11 | 19 |
-| 90d | 2026-10-01 | 3 | 24 | 22 | 4 | 14 | 34 |
-| last180d | 2026-07-03 | 3 | 54 | 28 | 14 | 21 | 73 |
-| 360d | 2026-01-04 | 11 | 204 | 31 | 66 | 42 | 244 |
-| last720d | 2025-01-09 | 25 | 384 | 31 | 170 | 55 | 549 |
+| 30d | 2026-12-01 | 3 | 10 | 16 | 1 | 6 | 17 |
+| last60d | 2026-11-01 | 3 | 17 | 21 | 2 | 12 | 23 |
+| 90d | 2026-10-02 | 3 | 26 | 24 | 4 | 14 | 38 |
+| last180d | 2026-07-04 | 3 | 56 | 30 | 14 | 22 | 77 |
+| 360d | 2026-01-05 | 11 | 204 | 33 | 66 | 43 | 248 |
+| last720d | 2025-01-10 | 25 | 386 | 33 | 169 | 56 | 554 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for lychee lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:29:34Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:23:10Z._
