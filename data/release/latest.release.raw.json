@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6925420,
       "digest": "sha256:a6c3ae7a21ed52e96b95635e6fafeb9cdb9cc5c7f10c9d7d111e109e7206dd9e",
-      "download_count": 21,
+      "download_count": 25,
       "created_at": "2026-12-28T00:23:22Z",
       "updated_at": "2026-12-28T00:23:24Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-aarch64-pc-windows-msvc.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:66df9952f531d34ca2d89f2a7a7531ebcc9101f3c6c6e4bf8f8cadee2726944d",
-      "download_count": 26,
+      "download_count": 34,
       "created_at": "2026-12-28T00:23:22Z",
       "updated_at": "2026-12-28T00:23:23Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-aarch64-pc-windows-msvc.zip.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7328034,
       "digest": "sha256:1efac07014185d7e4b14e7f06348648694ecad6b52dcd0fe2478201773d70d8b",
-      "download_count": 1020,
+      "download_count": 1371,
       "created_at": "2026-12-28T00:28:00Z",
       "updated_at": "2026-12-28T00:28:01Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-aarch64-unknown-linux-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:135256a0330f400f6605edb9c83cb3095d41b52a84b4289971ecdf697233ba35",
-      "download_count": 470,
+      "download_count": 558,
       "created_at": "2026-12-28T00:28:00Z",
       "updated_at": "2026-12-28T00:28:00Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6751044,
       "digest": "sha256:b115fd19543c985ae061b76cc7991c79d06a2b2c8c4661273efe47fad14d7cc5",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-28T00:25:46Z",
       "updated_at": "2026-12-28T00:25:46Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-armv7-unknown-linux-gnueabihf.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:3ad8d57a9508bbab260b1ef9d3ff49de6a9f155e02b36216aff4d892082629b6",
-      "download_count": 19,
+      "download_count": 26,
       "created_at": "2026-12-28T00:25:46Z",
       "updated_at": "2026-12-28T00:25:46Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-armv7-unknown-linux-gnueabihf.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 7994055,
       "digest": "sha256:34cd6377d84f31fb2bd813d3d798a27c2f44660501c494b5f1c62fa7b842ccfe",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-28T00:26:19Z",
       "updated_at": "2026-12-28T00:26:20Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-i686-unknown-linux-gnu.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 103,
       "digest": "sha256:72cf6cb9fa8de7e82b8d3f580601f13872f554e37919f9530eb9c85d13a0fe4d",
-      "download_count": 19,
+      "download_count": 26,
       "created_at": "2026-12-28T00:26:19Z",
       "updated_at": "2026-12-28T00:26:20Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-i686-unknown-linux-gnu.tar.gz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 7529520,
       "digest": "sha256:195e7568f79b0c1c69ce871fabe97d7f88a830ac4e00e428734a86c664bb9ff8",
-      "download_count": 320,
+      "download_count": 391,
       "created_at": "2026-12-28T00:33:55Z",
       "updated_at": "2026-12-28T00:33:55Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-x86_64-apple-darwin.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:2f986e6feae759f996c84d8a9b3616faaf5cff56f7e9008a97bfc86d61195227",
-      "download_count": 189,
+      "download_count": 237,
       "created_at": "2026-12-28T00:33:55Z",
       "updated_at": "2026-12-28T00:33:55Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-x86_64-apple-darwin.tar.gz.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 7095911,
       "digest": "sha256:2fb4987acfcd1c29a94bc094ef778614fc794707a839ceb519a842388e548b6e",
-      "download_count": 892,
+      "download_count": 1177,
       "created_at": "2026-12-28T00:24:09Z",
       "updated_at": "2026-12-28T00:24:21Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-x86_64-pc-windows-msvc.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:dbb1d9fef56459aaf1d365f580c31f53a77c7d82a51c847345f3ac1e09a952a9",
-      "download_count": 133,
+      "download_count": 152,
       "created_at": "2026-12-28T00:24:09Z",
       "updated_at": "2026-12-28T00:24:09Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-x86_64-pc-windows-msvc.zip.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 7918399,
       "digest": "sha256:740b9737c542a8fb3f78e1c56542b72963b510c7183c2af15730d6f050d6481f",
-      "download_count": 17566,
+      "download_count": 24749,
       "created_at": "2026-12-28T00:26:02Z",
       "updated_at": "2026-12-28T00:26:03Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-x86_64-unknown-linux-gnu.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:869b0d0c20ac9e09ae94cc03c0b3a21b90b364bfdd6256ec6f228c83a32ac16c",
-      "download_count": 3528,
+      "download_count": 4468,
       "created_at": "2026-12-28T00:26:02Z",
       "updated_at": "2026-12-28T00:26:02Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/lychee-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 29279,
       "digest": "sha256:0f336b962a1b27d12cfb3de77b1c34a07c4218b6a1f6cd4fa24322ec9a1f22fa",
-      "download_count": 2633,
+      "download_count": 3408,
       "created_at": "2026-12-28T00:17:18Z",
       "updated_at": "2026-12-28T00:17:18Z",
       "browser_download_url": "https://github.com/lycheeverse/lychee/releases/download/lychee-v0.25.0/schema.json"
